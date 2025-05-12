@@ -1,0 +1,1 @@
+SBG Skills 2017 `https://docs.google.com/presentation/d/1ONSczwte0OnjijCSnokDBI1J7tpT7WJMDlmfoYWzwAA/htmlpresent`
