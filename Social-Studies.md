@@ -5,3 +5,4 @@
 * [Social Studies Chapter 1 Part 3 Disadvantages of Citizenship](https://www.youtube.com/watch?v=eBd6W3F3Af0)
 * [Social Studies: Chapter 4 Part 1 What is Diversity](https://www.youtube.com/watch?v=_VRdUe1i_es&list=PLPcnIR7phVHsqkMCT5p9d6taauwLDyqbw&index=12)
 * [Social Studies: Chapter 10 Part 1 Cultural Homogenisation and Hybridisation Introduction](https://www.youtube.com/watch?v=vjey526fz2o&list=PLPcnIR7phVHsqkMCT5p9d6taauwLDyqbw&index=22)
+* [Social Studies - How to Answer Comparison SBQ Part 3](https://www.youtube.com/watch?v=Tsr2jdNWLlU&list=PLPcnIR7phVHsqkMCT5p9d6taauwLDyqbw&index=28)
