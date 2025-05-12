@@ -1,1 +1,5 @@
-SBG Skills 2017 `https://docs.google.com/presentation/d/1ONSczwte0OnjijCSnokDBI1J7tpT7WJMDlmfoYWzwAA/htmlpresent`
+[SBQ skills 2017 google](https://docs.google.com/presentation/d/1ONSczwte0OnjijCSnokDBI1J7tpT7WJMDlmfoYWzwAA/htmlpresent)
+[Social Studies - Mr Goh Playlist](https://www.youtube.com/watch?v=DHvaEBoCG70&list=PLPcnIR7phVHsqkMCT5p9d6taauwLDyqbw)
+* [Social Studies Chapter 1 Part 1 Citizenship](https://www.youtube.com/watch?v=DHvaEBoCG70)
+* [Social Studies Chapter 1 Part 2 Advantages of Citizenship](https://www.youtube.com/watch?v=Cdp-0krqL14)
+* [Social Studies Chapter 1 Part 3 Disadvantages of Citizenship](https://www.youtube.com/watch?v=eBd6W3F3Af0)
