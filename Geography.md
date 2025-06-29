@@ -8,6 +8,7 @@
 
 * [How to study: Weather and Climate (Gateway 1) - Bernice Loon](https://www.youtube.com/watch?v=zBKJkljLXEI&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=21)
 
+* [Deep dive on GEL Topics 1 and 2](https://www.youtube.com/watch?v=Z8YpfP5HwhQ&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=45)
 * [Overview of Topic 1 Climate Cluster](https://www.youtube.com/watch?v=99_TRRPEvVg&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=46)
 * [Overview of Topic 2 Climate Cluster](https://www.youtube.com/watch?v=uM9WX_TvDb8&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=47)
-[Overview of Topic 3 Climate Cluster](https://www.youtube.com/watch?v=obiqqiZeTSE&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=48)
+* [Overview of Topic 3 Climate Cluster](https://www.youtube.com/watch?v=obiqqiZeTSE&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=48)
