@@ -101,40 +101,40 @@ Exacheck for precheck
 
 ### Upgrade 12c to 19c 
 
-[PRE-UPGRADE TASKS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#pre)
-[2. Backup](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#2)
-[3. Run preupgrade script](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#3)
-[4. View Preupgrade log](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#4)
-[5. Minimum tablespace sizes for upgrade](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#5)
-[6. Update INITIALIZATION PARAMETERS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#6)
-[7. Gather DICTIONARY STATS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#7)
-[8. Purge Recyclebin](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#8)
-[9. Refresh MVs](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#9)
-[10. Run preupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#10)
-[11. Verify archive log dest size](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#11)
-[12. Stop LISTENER](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#12)
-[13. Create Flashback Guaranteed Restore Point](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#13)
-[UPGRADE TASK](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#upgrade)
-[14. Shutdown Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#14)
-[15. Copy init and password files from 12c to 19c dbs home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#15)
-[16. Startup DB in Upgrade mode](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#16)
-[17. Run dbupgrade](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#17)
-[18. Starup DB from 19c home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#18)
-[POST-UPGRADE TASKS WHEN DBUA USING](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#post)
-[19. Run catcon.pl to start utlrp.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#19)
-[20. Run postupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#20)
-[21. Upgrade Timezone](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#21)
-[22. Run utlusts.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#22)
-[23. Run catuppst.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#23)
-[24. Re-Run postupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#24)
-[25. Reverify INVALID OBJECTS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#25)
-[26. Drop Restore point](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#26)
-[27. Set COMPATIBALE parameter value to 19.0.0](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#27)
-[28. Verify DBA_REGISTRY](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#28)
-[29. Add TNS Entries in 19c TNS home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#29)
-[30. Password File – orapwCID](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#30)
-[31. Edit oratab](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#31)
-[32. Back Up the Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#32)
+* [PRE-UPGRADE TASKS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#pre)
+* [2. Backup](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#2)
+* [3. Run preupgrade script](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#3)
+* [4. View Preupgrade log](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#4)
+* [5. Minimum tablespace sizes for upgrade](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#5)
+* [6. Update INITIALIZATION PARAMETERS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#6)
+* [7. Gather DICTIONARY STATS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#7)
+* [8. Purge Recyclebin](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#8)
+* [9. Refresh MVs](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#9)
+* [10. Run preupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#10)
+* [11. Verify archive log dest size](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#11)
+* [12. Stop LISTENER](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#12)
+* [13. Create Flashback Guaranteed Restore Point](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#13)
+* [UPGRADE TASK](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#upgrade)
+* [14. Shutdown Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#14)
+* [15. Copy init and password files from 12c to 19c dbs home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#15)
+* [16. Startup DB in Upgrade mode](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#16)
+* [17. Run dbupgrade](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#17)
+* [18. Starup DB from 19c home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#18)
+* [POST-UPGRADE TASKS WHEN DBUA USING](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#post)
+* [19. Run catcon.pl to start utlrp.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#19)
+* [20. Run postupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#20)
+* [21. Upgrade Timezone](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#21)
+* [22. Run utlusts.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#22)
+* [23. Run catuppst.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#23)
+* [24. Re-Run postupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#24)
+* [25. Reverify INVALID OBJECTS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#25)
+* [26. Drop Restore point](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#26)
+* [27. Set COMPATIBALE parameter value to 19.0.0](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#27)
+* [28. Verify DBA_REGISTRY](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#28)
+* [29. Add TNS Entries in 19c TNS home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#29)
+* [30. Password File – orapwCID](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#30)
+* [31. Edit oratab](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#31)
+* [32. Back Up the Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#32)
 
 ## PDB questions
 1. What are the common concepts of multitenant database?
@@ -244,7 +244,7 @@ What is a rolling upgrade?
 
 What is cache fusion?
 Ans:
-Transferring of data between RAC instances by using private network. Cache Fusion is the remote memory mapping of Oracle buffers, shared between the caches of participating nodes in the cluster
+- Transferring of data between RAC instances by using private network. Cache Fusion is the remote memory mapping of Oracle buffers, shared between the caches of participating nodes in the cluster
 
 What is the purpose of Private Interconnect?
 Ans:
@@ -260,7 +260,7 @@ check /var/opt/oracle/ocr.loc or /etc/ocr.loc
 - ocrcheck
 
 What is Voting file/disk and how many files should be there?
-Voting disk is akin to the quorum disk, which helps to avoid the split-brain syndrome. Oracle RAC uses the voting disk to manage cluster membership by way of a health check and arbitrates cluster ownership among the instances in case of network failures
+- Voting disk is akin to the quorum disk, which helps to avoid the split-brain syndrome. Oracle RAC uses the voting disk to manage cluster membership by way of a health check and arbitrates cluster ownership among the instances in case of network failures
 
 Number of voting files must be odd i.e. 1, 3, 5, 7, 9
 
@@ -285,7 +285,7 @@ Ans:
 
 
 How to kill Oracle session
-Ans : 
+- Ans : 
 - alter system kill session 'SID, SERIAL#,@instance_id'
 
 crsd – Cluster Resource Services Daemon. It manages the startup the resources like database, listener, VIP
@@ -293,27 +293,27 @@ cssd – Cluster Synchronization Services Daemon. Manages cluster configuration 
 evmd – Event Manager Daemon
 
 What is an OCR file?
-# stores and manages information about the components that Oracle Clusterware controls, such as Oracle RAC databases, listeners, virtual IP addresses (VIPs), services and any applications.
+- stores and manages information about the components that Oracle Clusterware controls, such as Oracle RAC databases, listeners, virtual IP addresses (VIPs), services and any applications.
 
 What is Voting file/disk and how many files should be there?
-# the voting disk to determine which instances are members of a cluster.
+- the voting disk to determine which instances are members of a cluster.
 Number of voting files must be odd i.e. 1, 3, 5, 7, 9, 11, 13, 15(max) 
 
 ## Golden gate
 
 ### main components of the Goldengate replication?
-Manager
-Extract
-Pump
-Replicate
+* Manager
+* Extract
+* Pump
+* Replicate
 
 ### Microservices
-Sender Server: Sends change data from source systems to the GoldenGate Microservices architecture
-Receiver Server: Receives change data from the source systems and updates the target systems
-Service Manager: Manages the lifecycle of the Microservices used to move and process data
-Admin Server: Provides a centralized point of control for the administration and management of the GoldenGate Microservices environment
-Distribution Server: Provides a centralized point for distributing and processing data
-Performance Metrics Server: Provides real-time performance metrics and statistics for the Microservices and data integration processes
+* Sender Server: Sends change data from source systems to the GoldenGate Microservices architecture
+* Receiver Server: Receives change data from the source systems and updates the target systems
+* Service Manager: Manages the lifecycle of the Microservices used to move and process data
+* Admin Server: Provides a centralized point of control for the administration and management of the GoldenGate Microservices environment
+* Distribution Server: Provides a centralized point for distributing and processing data
+* Performance Metrics Server: Provides real-time performance metrics and statistics for the Microservices and data integration processes
 
 ### How can you see Golden Gate errors?
 Answer:
@@ -327,16 +327,16 @@ ggserr.log file
 # security - password issues
 
 What is the difference between classical extract and integrated extract?
-The Classic Capture mode is the traditional Extract process that accesses the database redo logs (optionally archive logs) to capture the DML changes occurring on the objects specified in the parameter files.
+- The Classic Capture mode is the traditional Extract process that accesses the database redo logs (optionally archive logs) to capture the DML changes -occurring on the objects specified in the parameter files.
 
 In the Integrated Capture/Extract mode, GoldenGate works directly with the database log mining server to receive the data changes in the form of logical change records (LCRs).
 
-### What is the use of PASSTHRU and NOPASSTHRU parameters ?
-Answer:
+What is the use of PASSTHRU and NOPASSTHRU parameters ?
+- Answer:
 parameter passthru indicates the source and target database tables structure are identical
 
-### Difference between Classic and Microservices
-Classic architecture in OGG involves deploying a single instance of the GoldenGate software on a server or a set of servers. This instance will handle all the data replication tasks, including capturing, transforming, and delivering data. In this architecture, GoldenGate is considered a monolithic application, where all the functionality is packaged together.
+Difference between Classic and Microservices
+- Classic architecture in OGG involves deploying a single instance of the GoldenGate software on a server or a set of servers. This instance will handle all the data replication tasks, including capturing, transforming, and delivering data. In this architecture, GoldenGate is considered a monolithic application, where all the functionality is packaged together.
 
 On the other hand, Microservices Architecture (MA) in OGG involves breaking down the GoldenGate application into smaller, independent services, each responsible for a specific function or task. These services communicate with each other via APIs and can be deployed, scaled, and updated independently. This architecture is designed to provide greater flexibility, scalability, and maintainability to the application.
 
