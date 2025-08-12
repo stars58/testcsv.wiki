@@ -279,15 +279,15 @@ Number of voting files must be odd i.e. 1, 3, 5, 7, 9, 11, 13, 15(max)
 * Performance Metrics Server: Provides real-time performance metrics and statistics for the Microservices and data integration processes
 
 ### How can you see Golden Gate errors?
-Answer:
+- Answer:
 ggsci> VIEW GGSEVT
 ggserr.log file
 
 ### Common Issues
-# data inconsistencies 
-# performance issues - memory
-# log file corruption
-# security - password issues
+*  data inconsistencies 
+*  performance issues - memory
+*  log file corruption
+*  security - password issues
 
 What is the difference between classical extract and integrated extract?
 - The Classic Capture mode is the traditional Extract process that accesses the database redo logs (optionally archive logs) to capture the DML changes -occurring on the objects specified in the parameter files.
