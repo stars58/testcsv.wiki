@@ -5,6 +5,7 @@
 * [Notes on Weather and climate](https://olevelgeog.blogspot.com/2011/10/wrath-of-nature.html) 
 * [Climate notes](https://sites.google.com/a/moe.edu.sg/physical-geography-2023/home)
 * [quizlet](https://quizlet.com/user/lee_wee8/folders)
+* [Geography PDF notes](https://drive.google.com/drive/folders/1yRSyUfomio0fxUneG_Z0eMr_4RThQMDP?usp=sharing)
 
 * [How to study: Weather and Climate (Gateway 1) - Bernice Loon](https://www.youtube.com/watch?v=zBKJkljLXEI&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=21)
 
