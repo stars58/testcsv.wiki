@@ -21,7 +21,7 @@
 1. Data collection - clean up - analysis - training - evaluate -model - predict
 1. Patching Questions
 
-For GI RU/RUR use “opatchauto apply”. 
+- For GI RU/RUR use “opatchauto apply”. 
 single instance DB use opatch apply
 
 Best Practices for Complex Environments
@@ -99,57 +99,20 @@ Exacheck for precheck
 * Patchmgr -cells cell (patch firmware, ilom, storage)
 * Patchmgr -dbnodes dbnodes (domU)
 
-### Upgrade 12c to 19c 
-
-* [PRE-UPGRADE TASKS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#pre)
-* [2. Backup](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#2)
-* [3. Run preupgrade script](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#3)
-* [4. View Preupgrade log](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#4)
-* [5. Minimum tablespace sizes for upgrade](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#5)
-* [6. Update INITIALIZATION PARAMETERS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#6)
-* [7. Gather DICTIONARY STATS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#7)
-* [8. Purge Recyclebin](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#8)
-* [9. Refresh MVs](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#9)
-* [10. Run preupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#10)
-* [11. Verify archive log dest size](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#11)
-* [12. Stop LISTENER](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#12)
-* [13. Create Flashback Guaranteed Restore Point](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#13)
-* [UPGRADE TASK](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#upgrade)
-* [14. Shutdown Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#14)
-* [15. Copy init and password files from 12c to 19c dbs home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#15)
-* [16. Startup DB in Upgrade mode](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#16)
-* [17. Run dbupgrade](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#17)
-* [18. Starup DB from 19c home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#18)
-* [POST-UPGRADE TASKS WHEN DBUA USING](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#post)
-* [19. Run catcon.pl to start utlrp.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#19)
-* [20. Run postupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#20)
-* [21. Upgrade Timezone](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#21)
-* [22. Run utlusts.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#22)
-* [23. Run catuppst.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#23)
-* [24. Re-Run postupgrade_fixups.sql](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#24)
-* [25. Reverify INVALID OBJECTS](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#25)
-* [26. Drop Restore point](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#26)
-* [27. Set COMPATIBALE parameter value to 19.0.0](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#27)
-* [28. Verify DBA_REGISTRY](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#28)
-* [29. Add TNS Entries in 19c TNS home](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#29)
-* [30. Password File – orapwCID](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#30)
-* [31. Edit oratab](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#31)
-* [32. Back Up the Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#32)
-
 ## PDB questions
 1. What are the common concepts of multitenant database?
 - Multitenant database consists of
 CDB is a container database which is similar like standalone database. Called CDB$ROOT
 PDB$SEED is a template database to create a databases within the CDB databases
 PDB<n> are individual or application databases
-Data dictionary between this databases are shared via internal links called object link and data link
+- Data dictionary between this databases are shared via internal links called object link and data link
 Users between CDB and PDB are different, there will be common users (starts with C##) and local users
 When the CDB starts up, the PDB will be in mount state, you must open them exclusively
 1. How about the datafiles system, sysaux , undo, redo etc , does they create when you create PDB?
 - Datafiles are individual to each database for cdb and each pdb
-Undofiles and redofiles are only one across container
-Tempfiles can be created in each database or share one across all databases
-SGA is shared across all databases
+- Undofiles and redofiles are only one across container
+- Tempfiles can be created in each database or share one across all databases
+- SGA is shared across all databases
 Background process are shared across all databases , no additional back ground process defined
 1. How about creating a user?
 - Well, this is something you have to be careful
@@ -225,18 +188,18 @@ Check clusterware logs, AHF,
 
 difference between Scan Listener and Node listener
 
-SCAN listeners that reroute connections --- to the local listener of the least loaded node
+- SCAN listeners that reroute connections --- to the local listener of the least loaded node
 
 If you used the SCAN Listener, Clients don’t need to change any TNS configuration after any nodes are down or adding,removing new nodes in the Cluster. This provides a High Availability for applications.
 
 
 What is a VIP in RAC use for?
 
-The VIP is an alternate Virtual IP address assigned to each node in a cluster. During a node failure the VIP of the failed node moves to the surviving node and relays to the application that the node has gone down. Without VIP, the application will wait for TCP timeout and then find out that the session is no longer live due to the failure.
+- The VIP is an alternate Virtual IP address assigned to each node in a cluster. During a node failure the VIP of the failed node moves to the surviving node and relays to the application that the node has gone down. Without VIP, the application will wait for TCP timeout and then find out that the session is no longer live due to the failure.
 
 How do we know which database instances are part of a RAC cluster?
 
-You can query the V$ACTIVE_INSTANCES view to determine the member instances of the RAC cluster
+- You can query the V$ACTIVE_INSTANCES view to determine the member instances of the RAC cluster
 
 What is a rolling upgrade?
 
@@ -252,12 +215,12 @@ Ans:
 
 What is OCR file?
 Ans:
-- bRAC configuration information repository that manages information about the cluster node list and instance-to-node mapping information.
+- RAC configuration information repository that manages information about the cluster node list and instance-to-node mapping information.
 
 How do you identify the OCR file location?
-Ans:
+- Ans:
 check /var/opt/oracle/ocr.loc or /etc/ocr.loc
-- ocrcheck
+ocrcheck
 
 What is Voting file/disk and how many files should be there?
 - Voting disk is akin to the quorum disk, which helps to avoid the split-brain syndrome. Oracle RAC uses the voting disk to manage cluster membership by way of a health check and arbitrates cluster ownership among the instances in case of network failures
@@ -272,11 +235,11 @@ What is GNS?
 
 Grid Naming service is alternative service to DNS , which will act as a sub domain in your DNS but managed by Oracle, with GNS the connection is routed to the cluster IP and manages internally
 What is FAN?
-Ans:
+- Ans:
 Applications can use Fast Application Notification (FAN) to enable rapid failure detection,
 
 What is TAF and TAF policies?
-Ans:
+- Ans:
 Transparent Application Failover (TAF) - A runtime failover for high availability environments, such as Real Application Clusters and Oracle Real Application Clusters Guard, TAF refers to the failover and re-establishment of application-to-service connections. It enables client applications to automatically reconnect to the database if the connection fails
 
 How to know the public IPs, private IPs, VIPs in RAC?
@@ -329,7 +292,7 @@ ggserr.log file
 What is the difference between classical extract and integrated extract?
 - The Classic Capture mode is the traditional Extract process that accesses the database redo logs (optionally archive logs) to capture the DML changes -occurring on the objects specified in the parameter files.
 
-In the Integrated Capture/Extract mode, GoldenGate works directly with the database log mining server to receive the data changes in the form of logical change records (LCRs).
+- In the Integrated Capture/Extract mode, GoldenGate works directly with the database log mining server to receive the data changes in the form of logical change records (LCRs).
 
 What is the use of PASSTHRU and NOPASSTHRU parameters ?
 - Answer:
