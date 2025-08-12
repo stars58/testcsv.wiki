@@ -179,45 +179,45 @@ transaction : eg goldengate, logical standby, streams
 non transaction : duplcate db, physical standby trasportable db
 
 ### Tuning
-Inefficient SQL
-Stale statistics
-Suboptimal execution plan
-Poorly construct SQL
-Using NOT
-Function in the select condition
-Not using bind variables
-Efficient SQL
-Minimal parsing
-Share cursors
-Using bind variables
-Indexes 
-Btree index
-Index Organize table
-Bitmap
-reverse index
-SQL tuning advisor
-SQL access advisor
-Bulk processing in PLSQL
-FORALL -to speed up non query DML
-BULK Collect - for others
-Result cache for freq access data
-Enable parallelism
-Partition 
-Range partition - partition by values
-Hash partition - partition with no obvious values
-List partition
-How to partition
-ALTER TABLE ... EXCHANGE PARTITION
-Alter table… move partition = 12c
+* Inefficient SQL
+* Stale statistics
+* Suboptimal execution plan
+* Poorly construct SQL
+* Using NOT
+* Function in the select condition
+* Not using bind variables
+* Efficient SQL
+* Minimal parsing
+* Share cursors
+* Using bind variables
+* Indexes 
+* Btree index
+* Index Organize table
+* Bitmap
+* reverse index
+* SQL tuning advisor
+* SQL access advisor
+* Bulk processing in PLSQL
+* FORALL -to speed up non query DML
+* BULK Collect - for others
+* Result cache for freq access data
+* Enable parallelism
+* Partition 
+* Range partition - partition by values
+* Hash partition - partition with no obvious values
+* List partition
+* How to partition
+* ALTER TABLE ... EXCHANGE PARTITION
+* Alter table… move partition = 12c
 
 
 
 ## RAC Questions
 
 Common RAC issues
-# Node eviction - network connectivity
-# Clusterware component
-# Security 
+*  Node eviction - network connectivity
+*  Clusterware component
+*  Security 
 
 Check clusterware logs, AHF, 
 
@@ -255,7 +255,7 @@ RAC configuration information repository that manages information about the clus
 How do you identify the OCR file location?
 Ans:
 check /var/opt/oracle/ocr.loc or /etc/ocr.loc
-# ocrcheck
+- ocrcheck
 
 What is Voting file/disk and how many files should be there?
 Voting disk is akin to the quorum disk, which helps to avoid the split-brain syndrome. Oracle RAC uses the voting disk to manage cluster membership by way of a health check and arbitrates cluster ownership among the instances in case of network failures
@@ -279,12 +279,12 @@ Transparent Application Failover (TAF) - A runtime failover for high availabilit
 
 How to know the public IPs, private IPs, VIPs in RAC?
 Ans:
-# olsnodes -n -p -i
+- olsnodes -n -p -i
 
 
 How to kill Oracle session
 Ans : 
-# alter system kill session 'SID, SERIAL#,@instance_id'
+- alter system kill session 'SID, SERIAL#,@instance_id'
 
 crsd – Cluster Resource Services Daemon. It manages the startup the resources like database, listener, VIP
 cssd – Cluster Synchronization Services Daemon. Manages cluster configuration by controlling which nodes are members of the cluster
@@ -299,13 +299,13 @@ Number of voting files must be odd i.e. 1, 3, 5, 7, 9, 11, 13, 15(max)
 
 ## Golden gate
 
-main components of the Goldengate replication?
+### main components of the Goldengate replication?
 Manager
 Extract
 Pump
 Replicate
 
-Microservices
+### Microservices
 Sender Server: Sends change data from source systems to the GoldenGate Microservices architecture
 Receiver Server: Receives change data from the source systems and updates the target systems
 Service Manager: Manages the lifecycle of the Microservices used to move and process data
@@ -313,12 +313,12 @@ Admin Server: Provides a centralized point of control for the administration and
 Distribution Server: Provides a centralized point for distributing and processing data
 Performance Metrics Server: Provides real-time performance metrics and statistics for the Microservices and data integration processes
 
-How can you see Golden Gate errors?
+### How can you see Golden Gate errors?
 Answer:
 ggsci> VIEW GGSEVT
 ggserr.log file
 
-Common Issues
+### Common Issues
 # data inconsistencies 
 # performance issues - memory
 # log file corruption
@@ -329,21 +329,21 @@ The Classic Capture mode is the traditional Extract process that accesses the da
 
 In the Integrated Capture/Extract mode, GoldenGate works directly with the database log mining server to receive the data changes in the form of logical change records (LCRs).
 
-What is the use of PASSTHRU and NOPASSTHRU parameters ?
+### What is the use of PASSTHRU and NOPASSTHRU parameters ?
 Answer:
 parameter passthru indicates the source and target database tables structure are identical
 
-Difference between Classic and Microservices
+### Difference between Classic and Microservices
 Classic architecture in OGG involves deploying a single instance of the GoldenGate software on a server or a set of servers. This instance will handle all the data replication tasks, including capturing, transforming, and delivering data. In this architecture, GoldenGate is considered a monolithic application, where all the functionality is packaged together.
 
 On the other hand, Microservices Architecture (MA) in OGG involves breaking down the GoldenGate application into smaller, independent services, each responsible for a specific function or task. These services communicate with each other via APIs and can be deployed, scaled, and updated independently. This architecture is designed to provide greater flexibility, scalability, and maintainability to the application.
 
 ## SQLServer
-SQL Server Mirroring vs SQL Server AlwaysOn
-Database Mirroring sessions allows for only one database at a time
-Mirroring is one-to-one meaning that you cannot have multi-site failovers
-Recovery point objective (RPO) generally refers to calculating how much data loss a company can experience within a period .RPO deals with the maximum amount of data loss
-Recovery time objective (RTO) often refers to the amount of time that an application, system and process can be down without causing significant damage to the business 
+* SQL Server Mirroring vs SQL Server AlwaysOn
+* Database Mirroring sessions allows for only one database at a time
+* Mirroring is one-to-one meaning that you cannot have multi-site failovers
+* Recovery point objective (RPO) generally refers to calculating how much data loss a company can experience within a period .RPO deals with the maximum amount of data loss
+* Recovery time objective (RTO) often refers to the amount of time that an application, system and process can be down without causing significant damage to the business 
 
 
 ## Big Data
