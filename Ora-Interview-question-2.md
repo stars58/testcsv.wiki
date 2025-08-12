@@ -137,7 +137,7 @@ Exacheck for precheck
 [32. Back Up the Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#32)
 
 ## PDB questions
-What are the common concepts of multitenant database?
+1. What are the common concepts of multitenant database?
 Multitenant database consists of
 CDB is a container database which is similar like standalone database. Called CDB$ROOT
 PDB$SEED is a template database to create a databases within the CDB databases
@@ -145,22 +145,22 @@ PDB<n> are individual or application databases
 Data dictionary between this databases are shared via internal links called object link and data link
 Users between CDB and PDB are different, there will be common users (starts with C##) and local users
 When the CDB starts up, the PDB will be in mount state, you must open them exclusively
-How about the datafiles system, sysaux , undo, redo etc , does they create when you create PDB?
+1. How about the datafiles system, sysaux , undo, redo etc , does they create when you create PDB?
 Datafiles are individual to each database for cdb and each pdb
 Undofiles and redofiles are only one across container
 Tempfiles can be created in each database or share one across all databases
 SGA is shared across all databases
 Background process are shared across all databases , no additional back ground process defined
-How about creating a user?
+1. How about creating a user?
 Well, this is something you have to be careful
 Normally you will use create user username identified by password, however this is not work anymore.
 When you want to create a common user across all databases for example, backupadmin, you must use C## as prefix
 Create user c##username identified by password; will create common user across all databases
 Create user c##username identified by password container=current; will create common user only at current container
 create user username identified by password container=all; does not work since the username does not contain c## prefix
-11. How about AWR data, does it common across all databases or individual to database?
+1. 11. How about AWR data, does it common across all databases or individual to database?
 Well that is why you have individual sysaux tablespace for each database, whenever the AWR statistics collected the statistics will be pushed respective databases not the common sysaux. Since this will give you the ability to have self contained database where if you plug this database to another instance, the statistics will not lost.
-12. So then, how to take a backup in Multitenant database? Shall i Take backup in rman does it take backup of all databases?
+1. 12. So then, how to take a backup in Multitenant database? Shall i Take backup in rman does it take backup of all databases?
 Yes, if you use backup database this will take all databases backup,
 To take the backup of only one particular db, use backup pluggable database
 Note: Archivelog backups will not be taken using pluggable database backup
@@ -240,7 +240,7 @@ You can query the V$ACTIVE_INSTANCES view to determine the member instances of t
 
 What is a rolling upgrade?
 
-A patch is considered a rolling if it is can be applied to the cluster binaries without having to shutting down the database in a RAC environment
+- A patch is considered a rolling if it is can be applied to the cluster binaries without having to shutting down the database in a RAC environment
 
 What is cache fusion?
 Ans:
@@ -248,11 +248,11 @@ Transferring of data between RAC instances by using private network. Cache Fusio
 
 What is the purpose of Private Interconnect?
 Ans:
-Clusterware uses the private interconnect for cluster synchronization (network heartbeat) and daemon communication between the clustered node
+- Clusterware uses the private interconnect for cluster synchronization (network heartbeat) and daemon communication between the clustered node
 
 What is OCR file?
 Ans:
-RAC configuration information repository that manages information about the cluster node list and instance-to-node mapping information.
+- bRAC configuration information repository that manages information about the cluster node list and instance-to-node mapping information.
 
 How do you identify the OCR file location?
 Ans:
@@ -266,7 +266,7 @@ Number of voting files must be odd i.e. 1, 3, 5, 7, 9
 
 How do I identify the voting disk location?
 Ans:
-# crsctl query css votedisk
+-  crsctl query css votedisk
 
 What is GNS?
 
@@ -349,33 +349,33 @@ On the other hand, Microservices Architecture (MA) in OGG involves breaking down
 
 
 ## Big Data
-Hadoop - 4v, mapreduce , yarn, HDFS
-Data access - Hive, pig , Hcatalog
-data transfer - sqoop, flume
-workflow - oozie, zookeeper
-nosql - hbase vs rdbms
-types of data : master, referenacne, operation
-security - preventive, detective, corrective
-sensitve data - PII, PHI, PCI
-data masking - redaction, tokeization, FPE, subsitution
-data in transit , sniffing, encryption
-loss of confidentiality, integrity
-types of hackers : hacktivist, cyber criminals, nation state, competitor, script kiddies, insiders
-data visualization
-exploratory, explanatory
-types of reports : standard, ad hoc, drilldown, alert, forcasting, predictive
-types of chart : 
-uni : bar, line, histogram
-bivariate : scatter plot
-dashboard
-outlier 
-spark, pyspark, jupyter
-machine learning : 
-classification, 
-regression ,
-Supervised,
-unsupervised learning
-linear regression
-logistic regression, decision tree
-k-means clustering
-neural networks
+* Hadoop - 4v, mapreduce , yarn, HDFS
+* Data access - Hive, pig , Hcatalog
+* data transfer - sqoop, flume
+* workflow - oozie, zookeeper
+* nosql - hbase vs rdbms
+* types of data : master, referenacne, operation
+* security - preventive, detective, corrective
+* sensitve data - PII, PHI, PCI
+* data masking - redaction, tokeization, FPE, subsitution
+* data in transit , sniffing, encryption
+* loss of confidentiality, integrity
+* types of hackers : hacktivist, cyber criminals, nation state, competitor, script kiddies, insiders
+* data visualization
+* exploratory, explanatory
+* types of reports : standard, ad hoc, drilldown, alert, forcasting, predictive
+* types of chart : 
+* uni : bar, line, histogram
+* bivariate : scatter plot
+* dashboard
+* outlier 
+* spark, pyspark, jupyter
+* machine learning : 
+* classification, 
+* regression ,
+* Supervised,
+* unsupervised learning
+* linear regression
+* logistic regression, decision tree
+* k-means clustering
+* neural networks
