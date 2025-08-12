@@ -1,10 +1,10 @@
 Oracle RAC & Database Interview Questions
-1. RAC Setup & Networking
+### 1. RAC Setup & Networking
 How many IP addresses are typically required for an Oracle RAC setup?
 
 Can you explain the role of Public, Private, VIP, and SCAN IPs in RAC?
 
-2. Patching & Maintenance
+### 2. Patching & Maintenance
 How is patching performed in an Oracle RAC environment?
 
 What is rolling patching and how does it minimize downtime in RAC?
@@ -13,7 +13,7 @@ Explain how Oracle’s opatchauto tool helps automate patching in RAC.
 
 What are the advantages and limitations of auto patching with opatchauto?
 
-3. Recovery & Flashback
+### 3. Recovery & Flashback
 What types of recovery are available in Oracle databases?
 
 Explain the difference between instance recovery, media recovery, and incomplete recovery.
@@ -24,7 +24,7 @@ How does Flashback Database work in a RAC environment?
 
 Can you use Flashback features for root cause analysis (RCA)? If yes, how?
 
-4. Performance Tuning
+### 4. Performance Tuning
 What are the latest Oracle performance tuning techniques used in RAC environments?
 
 How do AWR and ADDM reports help in performance tuning?
@@ -37,7 +37,7 @@ How do you monitor long-running SQL statements in real-time?
 
 What role does the Oracle In-Memory option play in performance improvement?
 
-5. Resource Management & Profiles
+### 5. Resource Management & Profiles
 What is an Oracle Profile and why is it important in managing database resources?
 
 What are some common resource limits that can be set in a profile?
