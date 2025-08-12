@@ -1,4 +1,4 @@
-Step-by-Step Applying PSU Patch in Oracle 12c For Single-Instance
+## Step-by-Step Applying PSU Patch in Oracle 12c For Single-Instance
 Check current version of Opatch Tool.
 Upgrade the Opatch utility.
 Take the backup of ORACLE_HOME.
@@ -49,7 +49,7 @@ Start serverA and serverB
 Run any required scripts on serverA/B
 Patch serverC and start the database
 
-Single Node
+### Single Node
 High Level steps for applying the Patch 
 Check current version of Opatch Tool
 Upgrade the Opatch utility
@@ -81,7 +81,7 @@ SQL> SELECT description,ACTION,STATUS,TARGET_BUILD_TIMESTAMP from dba_registry_s
 crsctl query crs releasepatch
 invalid objects after the execution of datapatch should have utlrp.sql
 
-### Exadata Features
+## Exadata Features
 Smart flash cache -  flash memory = faster access
 Storage indexes - data maps predict the values fails within the min/max region
 Smart scan & cell offloading - move processing from DB to storage layer, reduce vol of traffic return to database
@@ -134,7 +134,7 @@ Patchmgr -dbnodes dbnodes (domU)
 [31. Edit oratab](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#31)
 [32. Back Up the Database](https://www.br8dba.com/upgrade-oracle-database-manually-from-12-2-0-1-to-19c/#32)
 
-PDB questions
+## PDB questions
 What are the common concepts of multitenant database?
 Multitenant database consists of
 CDB is a container database which is similar like standalone database. Called CDB$ROOT
@@ -163,13 +163,13 @@ Yes, if you use backup database this will take all databases backup,
 To take the backup of only one particular db, use backup pluggable database
 Note: Archivelog backups will not be taken using pluggable database backup
 
-Cloning PDB
+### Cloning PDB
 Create a database link in the local database, pointing to the remote database.
 Create a user in the remote database for use with the database link.
 CREATE PLUGGABLE DATABASE pdb5new FROM pdb5@clone_link;
 The PDB is opened in read-write mode to complete the process
 
-Troubleshooting
+### Troubleshooting
 Adrci
 Tfactl, ahf
 Alert.log
@@ -178,7 +178,7 @@ migration
 transaction : eg goldengate, logical standby, streams
 non transaction : duplcate db, physical standby trasportable db
 
-Tuning
+### Tuning
 Inefficient SQL
 Stale statistics
 Suboptimal execution plan
@@ -212,7 +212,7 @@ Alter table… move partition = 12c
 
 
 
-RAC Questions
+## RAC Questions
 
 Common RAC issues
 # Node eviction - network connectivity
@@ -297,7 +297,7 @@ What is Voting file/disk and how many files should be there?
 # the voting disk to determine which instances are members of a cluster.
 Number of voting files must be odd i.e. 1, 3, 5, 7, 9, 11, 13, 15(max) 
 
-Golden gate
+## Golden gate
 
 main components of the Goldengate replication?
 Manager
@@ -338,7 +338,7 @@ Classic architecture in OGG involves deploying a single instance of the GoldenGa
 
 On the other hand, Microservices Architecture (MA) in OGG involves breaking down the GoldenGate application into smaller, independent services, each responsible for a specific function or task. These services communicate with each other via APIs and can be deployed, scaled, and updated independently. This architecture is designed to provide greater flexibility, scalability, and maintainability to the application.
 
-SQLServer
+## SQLServer
 SQL Server Mirroring vs SQL Server AlwaysOn
 Database Mirroring sessions allows for only one database at a time
 Mirroring is one-to-one meaning that you cannot have multi-site failovers
@@ -346,7 +346,7 @@ Recovery point objective (RPO) generally refers to calculating how much data los
 Recovery time objective (RTO) often refers to the amount of time that an application, system and process can be down without causing significant damage to the business 
 
 
-Big Data
+## Big Data
 Hadoop - 4v, mapreduce , yarn, HDFS
 Data access - Hive, pig , Hcatalog
 data transfer - sqoop, flume
