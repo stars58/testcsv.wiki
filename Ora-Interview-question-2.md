@@ -138,7 +138,7 @@ Exacheck for precheck
 
 ## PDB questions
 1. What are the common concepts of multitenant database?
-Multitenant database consists of
+- Multitenant database consists of
 CDB is a container database which is similar like standalone database. Called CDB$ROOT
 PDB$SEED is a template database to create a databases within the CDB databases
 PDB<n> are individual or application databases
@@ -146,22 +146,22 @@ Data dictionary between this databases are shared via internal links called obje
 Users between CDB and PDB are different, there will be common users (starts with C##) and local users
 When the CDB starts up, the PDB will be in mount state, you must open them exclusively
 1. How about the datafiles system, sysaux , undo, redo etc , does they create when you create PDB?
-Datafiles are individual to each database for cdb and each pdb
+- Datafiles are individual to each database for cdb and each pdb
 Undofiles and redofiles are only one across container
 Tempfiles can be created in each database or share one across all databases
 SGA is shared across all databases
 Background process are shared across all databases , no additional back ground process defined
 1. How about creating a user?
-Well, this is something you have to be careful
+- Well, this is something you have to be careful
 Normally you will use create user username identified by password, however this is not work anymore.
 When you want to create a common user across all databases for example, backupadmin, you must use C## as prefix
 Create user c##username identified by password; will create common user across all databases
 Create user c##username identified by password container=current; will create common user only at current container
 create user username identified by password container=all; does not work since the username does not contain c## prefix
 1. 11. How about AWR data, does it common across all databases or individual to database?
-Well that is why you have individual sysaux tablespace for each database, whenever the AWR statistics collected the statistics will be pushed respective databases not the common sysaux. Since this will give you the ability to have self contained database where if you plug this database to another instance, the statistics will not lost.
+- Well that is why you have individual sysaux tablespace for each database, whenever the AWR statistics collected the statistics will be pushed respective databases not the common sysaux. Since this will give you the ability to have self contained database where if you plug this database to another instance, the statistics will not lost.
 1. 12. So then, how to take a backup in Multitenant database? Shall i Take backup in rman does it take backup of all databases?
-Yes, if you use backup database this will take all databases backup,
+- Yes, if you use backup database this will take all databases backup,
 To take the backup of only one particular db, use backup pluggable database
 Note: Archivelog backups will not be taken using pluggable database backup
 
