@@ -92,10 +92,10 @@ IORM - resource manager - policies to prioritize databases on storage layer
 Launch patchmgr from the compute node that is node 1 that has user equivalence setup to all the Compute nodes. 
 Patch all the compute nodes except node 1 and later patch node 1 alone.
 Exacheck for precheck
-Dcli -i root -gi command
-Patchmgr command
-Patchmgr -cells cell (patch firmware, ilom, storage)
-Patchmgr -dbnodes dbnodes (domU)
+* Dcli -i root -gi command
+* Patchmgr command
+* Patchmgr -cells cell (patch firmware, ilom, storage)
+* Patchmgr -dbnodes dbnodes (domU)
 
 ### Upgrade 12c to 19c 
 
