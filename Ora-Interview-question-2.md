@@ -1,25 +1,25 @@
 ## Step-by-Step Applying PSU Patch in Oracle 12c For Single-Instance
-Check current version of Opatch Tool.
-Upgrade the Opatch utility.
-Take the backup of ORACLE_HOME.
-Shutdown the Database and Listener.
-Apply PSU patch on ORACLE_HOME.
-Execute Post installation Scripts (datapatch)
-Startup the Database and Listener.
+1. Check current version of Opatch Tool.
+1. Upgrade the Opatch utility.
+1. Take the backup of ORACLE_HOME.
+1. Shutdown the Database and Listener.
+1. Apply PSU patch on ORACLE_HOME.
+1. Execute Post installation Scripts (datapatch)
+1. Startup the Database and Listener.
 
 
-TP - What did you learn in BIG Data?
-4v - vol, velocity, variety veracity
-Architecture of Hadoop, map reduce, hive, sqoop , flume 
-ETL vs ELT
-Data protection low PCI, HIPAA, PDPA
-Data visualization, types of charts, qiwkview, tableau
-Programming using spark python jupyter notebook
-Data preparation (cleaning, transform, exploration)
-Supervised learning - classification, regression
-Unsupervised learning - clustering , association
-Data collection - clean up - analysis - training - evaluate -model - predict
-Patching Questions
+1. TP - What did you learn in BIG Data?
+1. 4v - vol, velocity, variety veracity
+1. Architecture of Hadoop, map reduce, hive, sqoop , flume 
+1. ETL vs ELT
+1. Data protection low PCI, HIPAA, PDPA
+1. Data visualization, types of charts, qiwkview, tableau
+1. Programming using spark python jupyter notebook
+1. Data preparation (cleaning, transform, exploration)
+1. Supervised learning - classification, regression
+1. Unsupervised learning - clustering , association
+1. Data collection - clean up - analysis - training - evaluate -model - predict
+1. Patching Questions
 
 For GI RU/RUR use “opatchauto apply”. 
 single instance DB use opatch apply
@@ -49,18 +49,18 @@ Start serverA and serverB
 Run any required scripts on serverA/B
 Patch serverC and start the database
 
-### Single Node
+### Single Node1. 
 High Level steps for applying the Patch 
-Check current version of Opatch Tool
-Upgrade the Opatch utility
-Take the backup of ORACLE_HOME
-Shutdown the Database and Listener
-Apply PSU patch on ORACLE_HOME
-opatch apply
-Startup the Database and Listener
-SQL> startup;
-Execute Post installation Scripts (datapatch)
-./datapatch -verbose
+1. Check current version of Opatch Tool
+1. Upgrade the Opatch utility
+1. Take the backup of ORACLE_HOME
+1. Shutdown the Database and Listener
+1. Apply PSU patch on ORACLE_HOME
+1. opatch apply
+1. Startup the Database and Listener
+1. SQL> startup;
+1. Execute Post installation Scripts (datapatch)
+1. ./datapatch -verbose
 
 
 Check the dba_registry_sqlpatch .
@@ -72,21 +72,23 @@ Run OPatch SystemSpace Check
 Apply patch
 Using opatchauto applying  -  opatchauto apply /u01/30135696
 Monitoring  the log 
+
 Node 2
 Copy the patch folder from 1st node to  2nd node
 Start applying on 2nd node
 opatchauto apply /u01/30135696
 Patch Post-Installation
+
 SQL> SELECT description,ACTION,STATUS,TARGET_BUILD_TIMESTAMP from dba_registry_sqlpatch;
 crsctl query crs releasepatch
 invalid objects after the execution of datapatch should have utlrp.sql
 
 ## Exadata Features
-Smart flash cache -  flash memory = faster access
-Storage indexes - data maps predict the values fails within the min/max region
-Smart scan & cell offloading - move processing from DB to storage layer, reduce vol of traffic return to database
-Hybrid columnar compression- compress for direct load
-IORM - resource manager - policies to prioritize databases on storage layer
+* Smart flash cache -  flash memory = faster access
+* Storage indexes - data maps predict the values fails within the min/max region
+* Smart scan & cell offloading - move processing from DB to storage layer, reduce vol of traffic return to database
+* Hybrid columnar compression- compress for direct load
+* IORM - resource manager - policies to prioritize databases on storage layer
 
 ### Exadata Patching
 Launch patchmgr from the compute node that is node 1 that has user equivalence setup to all the Compute nodes. 
