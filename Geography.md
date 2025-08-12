@@ -6,6 +6,7 @@
 * [Climate notes](https://sites.google.com/a/moe.edu.sg/physical-geography-2023/home)
 * [quizlet](https://quizlet.com/user/lee_wee8/folders)
 * [Geography PDF notes](https://drive.google.com/drive/folders/1yRSyUfomio0fxUneG_Z0eMr_4RThQMDP?usp=sharing)
+* [Climate notes](https://document.grail.moe/2c5e3e8c53a64ce9821145115861f427.pdf)
 
 * [How to study: Weather and Climate (Gateway 1) - Bernice Loon](https://www.youtube.com/watch?v=zBKJkljLXEI&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=21)
 
@@ -13,3 +14,38 @@
 * [Overview of Topic 1 Climate Cluster](https://www.youtube.com/watch?v=99_TRRPEvVg&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=46)
 * [Overview of Topic 2 Climate Cluster](https://www.youtube.com/watch?v=uM9WX_TvDb8&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=47)
 * [Overview of Topic 3 Climate Cluster](https://www.youtube.com/watch?v=obiqqiZeTSE&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=48)
+
+### Data analysis
+
+VALIDITY:
+
+evaluate whether data is valid -> see if data supports hypothesis
+
+evaluate collection method -> see if the way they collected it supports their hypothesis (is it accurate?)
+
+RELIABILITY reliability -> how many times/frequency (if they repeated it diff timings diff days then it’s valid, if it’s only done irregularly/once then not valid)
+
+reliability is frequency -> just increase number of days conducting investigation
+
+Write that the students have went out and collected results, not caring if the results are accurate or not, as long as it addresses the investigation question. Some usual answers are :
+
+e.g :
+
+The findings are valid because the data collected addresses the investigation question, highlighting the more popular check-in times -> from sample paper
+
+The students covered 2 locations that had a different range of public transport facilities based on the age of the estates, and this gives a good coverage of the different areas. -> SMSS paper 3E
+
+2. Not reliable
+
+common answers are like -> (quoted blocks are answers form some schs prelims papers!)
+
+sample size TOO small
+
+Time
+
+Double counting :
+
+possibility of double-counting in observation/ consolidated data [1 mark] though each pair simultaneously walked down a different stretch, they could be counting the same bicycle/ PMD travelling down the entire 1.7km length of Balestier Road
+
+-> for evaluating questions, please analyse the data carefully and think of any plausible answers! Don't stress out too much and like legit if we don't know the answers, at least write down something!!
+
