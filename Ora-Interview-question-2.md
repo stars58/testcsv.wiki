@@ -251,9 +251,9 @@ How to kill Oracle session
 - Ans : 
 - alter system kill session 'SID, SERIAL#,@instance_id'
 
-crsd – Cluster Resource Services Daemon. It manages the startup the resources like database, listener, VIP
-cssd – Cluster Synchronization Services Daemon. Manages cluster configuration by controlling which nodes are members of the cluster
-evmd – Event Manager Daemon
+* crsd – Cluster Resource Services Daemon. It manages the startup the resources like database, listener, VIP
+* cssd – Cluster Synchronization Services Daemon. Manages cluster configuration by controlling which nodes are members of the cluster
+* evmd – Event Manager Daemon
 
 What is an OCR file?
 - stores and manages information about the components that Oracle Clusterware controls, such as Oracle RAC databases, listeners, virtual IP addresses (VIPs), services and any applications.
