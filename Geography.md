@@ -7,6 +7,7 @@
 * [quizlet](https://quizlet.com/user/lee_wee8/folders)
 * [Geography PDF notes](https://drive.google.com/drive/folders/1yRSyUfomio0fxUneG_Z0eMr_4RThQMDP?usp=sharing)
 * [Climate notes](https://document.grail.moe/2c5e3e8c53a64ce9821145115861f427.pdf)
+* [Geography in Everyday Life](https://www.thatgeographyteacher.com/gel)
 
 * [How to study: Weather and Climate (Gateway 1) - Bernice Loon](https://www.youtube.com/watch?v=zBKJkljLXEI&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=21)
 
