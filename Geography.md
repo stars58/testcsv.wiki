@@ -4,7 +4,7 @@
 * [Geography in everyday life](https://sites.google.com/a/moe.edu.sg/physical-geography-2023/cluster-1-geography-in-everyday-life)
 * [Notes on Weather and climate](https://olevelgeog.blogspot.com/2011/10/wrath-of-nature.html) 
 * [Climate notes](https://sites.google.com/a/moe.edu.sg/physical-geography-2023/home)
-* [quizlet](https://quizlet.com/user/lee_wee8/folders)
+* [quizlet](https://quizlet.com/user/lee_wee8/folders/geography?i=6fhh73&x=1xqt)
 * [Geography PDF notes](https://drive.google.com/drive/folders/1yRSyUfomio0fxUneG_Z0eMr_4RThQMDP?usp=sharing)
 * [Climate notes](https://document.grail.moe/2c5e3e8c53a64ce9821145115861f427.pdf)
 * [Geography in Everyday Life](https://www.thatgeographyteacher.com/gel)
