@@ -10,8 +10,10 @@
 * [The Periodic Table Explained](https://www.youtube.com/watch?v=wXRHz5ZEIK0&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=18)
 
 ## Chemical Reactions
-* [text](url)
-* [text](url)
+* [Reactions Of Metals With Water](https://www.youtube.com/watch?v=sX-uzr8xhWY&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=46)
+* [ The Reactivity Series - Metal Reactions | Displacement Reactions](https://www.youtube.com/watch?v=NBw5s7cuwMc&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=47)
+* [Group 1 Part 1](https://www.youtube.com/watch?v=Z9U0728-fPY&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=15)
+* [Group 7 - The Halogens | Properties of Matter](https://www.youtube.com/watch?v=yW_C10cEzMk&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=48)
  
 ## Moles
 * [Introduction to Moles](https://www.youtube.com/watch?v=wI56mHUDJgQ&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=41)
