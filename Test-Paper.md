@@ -1,6 +1,7 @@
 [Holy Grail past year paper](https://grail.moe/library)
 ## Chinese
 [chinese notes](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Chinese&doc_type=Notes%2FPractices)
+[chinese exams](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Exam+Papers&page=1&subject=Chinese)
 ## Social Studies
 [social studies](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Social+Studies&doc_type=Notes%2FPractices)
 ## Physics 
