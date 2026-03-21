@@ -15,7 +15,9 @@
  
 ## Moles
 * [Introduction to Moles](https://www.youtube.com/watch?v=wI56mHUDJgQ&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=41)
-* [ow to Calculate Molar Mass Practice Problems](https://www.youtube.com/watch?v=Qflq48Foh2w&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=42)
+* [How to Calculate Molar Mass Practice Problems](https://www.youtube.com/watch?v=Qflq48Foh2w&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=42)
+* [Gas Calculations - Volume & Moles | Mass, Moles & Mr](https://www.youtube.com/watch?v=Xx9xrkbDLog&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=43)
+* [Moles, Concentration & Volume Calculations](https://www.youtube.com/watch?v=MEQ1YGxfAQ4&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=44)
 
 ## Acids and Bases
 * [Acids & Bases - pH | Features | Neutralisation Reactions ](https://www.youtube.com/watch?v=Yrf3Z_TQu_k&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=26)
