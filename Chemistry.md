@@ -6,13 +6,21 @@
 * [Isotopes and Elements Practice Problems](https://www.youtube.com/watch?v=n4WZ0-fItt8&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=13)
 
 ## Periodic Table
-* [text](url)
-* [text](url)
+* [The Periodic Table: Atomic Radius, Ionization Energy, and Electronegativity](https://www.youtube.com/watch?v=hePb00CqvP0&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=19)
+* [The Periodic Table Explained](https://www.youtube.com/watch?v=wXRHz5ZEIK0&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=18)
 
 ## Chemical Reactions
 * [text](url)
 * [text](url)
  
-## Hydrocarbon
+## Moles
 * [text](url)
+* [text](url)
+
+## Acids and Bases
+* [- Acids & Bases - pH | Features | Neutralisation Reactions ](https://www.youtube.com/watch?v=Yrf3Z_TQu_k&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=26)
+* [Acids and Bases - Basic Introduction](https://www.youtube.com/watch?v=FM2MpMbV0rw&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=25)
+
+## Hydrocarbon
+* [What is a Hydrocarbon? What are Alkanes? Hydrocarbons and Alkanes](https://www.youtube.com/watch?v=ykIFTtTjoso&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=29)
 * [text](url)
