@@ -14,13 +14,13 @@
 * [text](url)
  
 ## Moles
-* [text](url)
-* [text](url)
+* [Introduction to Moles](https://www.youtube.com/watch?v=wI56mHUDJgQ&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=41)
+* [ow to Calculate Molar Mass Practice Problems](https://www.youtube.com/watch?v=Qflq48Foh2w&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=42)
 
 ## Acids and Bases
-* [- Acids & Bases - pH | Features | Neutralisation Reactions ](https://www.youtube.com/watch?v=Yrf3Z_TQu_k&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=26)
+* [Acids & Bases - pH | Features | Neutralisation Reactions ](https://www.youtube.com/watch?v=Yrf3Z_TQu_k&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=26)
 * [Acids and Bases - Basic Introduction](https://www.youtube.com/watch?v=FM2MpMbV0rw&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=25)
 
 ## Hydrocarbon
 * [What is a Hydrocarbon? What are Alkanes? Hydrocarbons and Alkanes](https://www.youtube.com/watch?v=ykIFTtTjoso&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=29)
-* [text](url)
+* [Alkanes: properties & combustion](https://www.youtube.com/watch?v=F8J2FirbIxg&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=31)
