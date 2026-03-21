@@ -13,7 +13,9 @@
 * [chemistry exams](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Exam+Papers&page=1&subject=Combined+Chemistry)
 ## Geography
 * [Geography notes](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Elective+Geography+&doc_type=Notes%2FPractices)
-* [Geography notes](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Exam+Papers&page=1&subject=Elective+Geography+)
+* [Geography exams](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Exam+Papers&page=1&subject=Elective+Geography+)
 ## Maths
+* [maths notes](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Notes%2FPractices&page=1&subject=Elementary+Mathematics)
+* [maths exams](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Exam+Papers&page=1&subject=Elementary+Mathematics)
 ## English
 * [English exams](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Exam+Papers&page=1&subject=English)
