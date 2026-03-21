@@ -1,0 +1,11 @@
+[Holy Grail past year paper](https://grail.moe/library)
+## Chinese
+[chinese notes](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Chinese&doc_type=Notes%2FPractices)
+## Social Studies
+[social studies](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Social+Studies&doc_type=Notes%2FPractices)
+## Physics 
+[physics notes](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Combined+Physics&doc_type=Notes%2FPractices)
+## Chemistry
+[chemistry](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Combined+Chemistry&doc_type=Notes%2FPractices&page=2)
+## Geography
+[Geography notes](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Elective+Geography+&doc_type=Notes%2FPractices)
