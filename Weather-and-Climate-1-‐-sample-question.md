@@ -2,27 +2,8 @@
 
 https://document.grail.moe/d4519418b7f749ba877e78c744ebe1e7.pdf
 
-### Question 2(i): Compare the rainfall and temperature of Moscow and Singapore
-Sample Answer (5 marks):
 
-**Temperature**: Moscow has a mean annual temperature of 5.0°C, while Singapore’s mean annual temperature is much higher at 26.9°C. Moscow experiences a large annual temperature range, with cold winters below freezing and warm summers, whereas Singapore’s temperature remains uniformly high throughout the year.
-
-**Rainfall**: Moscow receives 688 mm of rainfall annually, which is relatively low compared to Singapore’s 2275 mm. Rainfall in Moscow is seasonal, with more precipitation in summer, while Singapore experiences high rainfall evenly distributed across the year, with peaks during the monsoon seasons.
-
-Overall comparison: Moscow has a cool, temperate climate with distinct seasons, while Singapore has a hot, wet equatorial climate with consistently high rainfall and temperature.
-
-### Question 2(ii): Explain why Moscow has a lower mean annual temperature than Singapore
-Sample Answer (4 marks):
-
-Moscow is located at 55°N latitude, much farther from the equator than Singapore at 1.3°N.
-
-Due to its higher latitude, Moscow receives less direct sunlight throughout the year, resulting in cooler temperatures.
-
-Singapore, being near the equator, experiences overhead sun rays year-round, leading to consistently high temperatures.
-
-Additionally, Moscow’s continental location means it is influenced by cold air masses from Siberia, while Singapore’s proximity to the sea moderates its climate, keeping it warm and humid.
-
-## Question 4: Identify and describe the type of climate found in Singapore
+### Question 4: Identify and describe the type of climate found in Singapore
 Sample Answer (5 marks):
 
 Singapore has an equatorial climate.
@@ -47,7 +28,7 @@ Keep answers structured and concise: description → comparison → explanation.
 Would you like me to prepare model answers for all the questions in the worksheet (Q1–Q8), so you’ll have a full set of practice responses aligned with O-Level standards?
 
 
-## Q1: Describe the distribution of rainfall in Singapore
+### Q1: Describe the distribution of rainfall in Singapore
 Sample Answer (4 marks):
 
 Rainfall is high throughout the year, with no distinct dry season.
@@ -58,11 +39,26 @@ Rainfall is evenly distributed across months, though some months record slightly
 
 This pattern reflects Singapore’s equatorial climate, influenced by convectional rainfall and monsoon winds.
 
-Q2(i): Compare the rainfall and temperature of Moscow and Singapore
-(Already answered earlier — see above.)
 
-Q2(ii): Explain why Moscow has a lower mean annual temperature than Singapore
-(Already answered earlier — see above.)
+### Question 2(i): Compare the rainfall and temperature of Moscow and Singapore
+Sample Answer (5 marks):
+
+**Temperature**: Moscow has a mean annual temperature of 5.0°C, while Singapore’s mean annual temperature is much higher at 26.9°C. Moscow experiences a large annual temperature range, with cold winters below freezing and warm summers, whereas Singapore’s temperature remains uniformly high throughout the year.
+
+**Rainfall**: Moscow receives 688 mm of rainfall annually, which is relatively low compared to Singapore’s 2275 mm. Rainfall in Moscow is seasonal, with more precipitation in summer, while Singapore experiences high rainfall evenly distributed across the year, with peaks during the monsoon seasons.
+
+Overall comparison: Moscow has a cool, temperate climate with distinct seasons, while Singapore has a hot, wet equatorial climate with consistently high rainfall and temperature.
+
+### Question 2(ii): Explain why Moscow has a lower mean annual temperature than Singapore
+Sample Answer (4 marks):
+
+Moscow is located at 55°N latitude, much farther from the equator than Singapore at 1.3°N.
+
+Due to its higher latitude, Moscow receives less direct sunlight throughout the year, resulting in cooler temperatures.
+
+Singapore, being near the equator, experiences overhead sun rays year-round, leading to consistently high temperatures.
+
+Additionally, Moscow’s continental location means it is influenced by cold air masses from Siberia, while Singapore’s proximity to the sea moderates its climate, keeping it warm and humid.
 
 ### Q3: Explain why Singapore experiences high rainfall throughout the year
 Sample Answer (5 marks):
