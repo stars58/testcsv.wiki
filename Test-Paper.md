@@ -1,4 +1,5 @@
-[Holy Grail past year paper](https://grail.moe/library)
+## [Smart Guppy](https://www.smartguppy.com/free-study-materials/list/)
+## [Holy Grail past year paper](https://grail.moe/library)
 ## Chinese
 * [chinese notes](https://grail.moe/library?category=GCE+%27O%27+Levels&subject=Chinese&doc_type=Notes%2FPractices)
 * [chinese exams](https://grail.moe/library?category=GCE+%27O%27+Levels&doc_type=Exam+Papers&page=1&subject=Chinese)
