@@ -3,18 +3,6 @@
 https://document.grail.moe/d4519418b7f749ba877e78c744ebe1e7.pdf
 
 
-### Question 4: Identify and describe the type of climate found in Singapore
-Sample Answer (5 marks):
-
-Singapore has an equatorial climate.
-
-It is characterized by high temperatures averaging around 27°C, with little variation throughout the year.
-
-Rainfall is abundant and evenly distributed, with annual precipitation exceeding 2000 mm.
-
-Humidity levels are consistently high, often above 80%.
-
-There are no distinct seasons, but rainfall peaks occur during the Northeast Monsoon (Nov–Jan) and Southwest Monsoon (Jun–Sep).
 
 **Exam Technique Notes**
 Always use data from figures (e.g., temperatures, rainfall amounts) to support answers.
@@ -73,8 +61,19 @@ Monsoon winds also contribute, with the Northeast Monsoon and Southwest Monsoon 
 
 High humidity and temperature ensure cloud formation and thunderstorms are common.
 
-Q4: Identify and describe the type of climate found in Singapore
-(Already answered earlier — see above.)
+
+### Question 4: Identify and describe the type of climate found in Singapore
+Sample Answer (5 marks):
+
+Singapore has an equatorial climate.
+
+It is characterized by high temperatures averaging around 27°C, with little variation throughout the year.
+
+Rainfall is abundant and evenly distributed, with annual precipitation exceeding 2000 mm.
+
+Humidity levels are consistently high, often above 80%.
+
+There are no distinct seasons, but rainfall peaks occur during the Northeast Monsoon (Nov–Jan) and Southwest Monsoon (Jun–Sep).
 
 ### Q5: Explain why Moscow experiences four distinct seasons
 Sample Answer (5 marks):
