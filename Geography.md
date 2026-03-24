@@ -18,7 +18,7 @@
 
 ### Data analysis
 
-VALIDITY:
+**VALIDITY**:
 
 evaluate whether data is valid -> see if data supports hypothesis
 
