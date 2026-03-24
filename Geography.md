@@ -24,7 +24,9 @@ evaluate whether data is valid -> see if data supports hypothesis
 
 evaluate collection method -> see if the way they collected it supports their hypothesis (is it accurate?)
 
-RELIABILITY reliability -> how many times/frequency (if they repeated it diff timings diff days then it’s valid, if it’s only done irregularly/once then not valid)
+**RELIABILITY** 
+
+reliability -> how many times/frequency (if they repeated it diff timings diff days then it’s valid, if it’s only done irregularly/once then not valid)
 
 reliability is frequency -> just increase number of days conducting investigation
 
