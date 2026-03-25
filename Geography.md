@@ -56,9 +56,9 @@ possibility of double-counting in observation/ consolidated data [1 mark] though
 
 ### Example
 * Unreliable - Number of days of data collection
-* o [Explanation] One weekend in June is insufficient as there will be
-* bias due to the effect of crowd difference during weekdays and
-* weekends.
+* > o [Explanation] One weekend in June is insufficient as there will be
+> * bias due to the effect of crowd difference during weekdays and
+> * weekends.
 * o Unreliable - Dates selected for data collection
 * o [Explanation] Selection of a date in June could have an inflated
 * effect and bias due to the larger number of children available due
