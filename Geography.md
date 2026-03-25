@@ -17,7 +17,7 @@
 * [Overview of Topic 3 Climate Cluster](https://www.youtube.com/watch?v=obiqqiZeTSE&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=48)
 
 ### Sample exams
-[2025 exams with answer](https://document.grail.moe/e0043076d49d4de2a0e0652d68902d60.pdf)
+[St Nicholas 2025 exams with answer](https://document.grail.moe/e0043076d49d4de2a0e0652d68902d60.pdf)
 ### Data analysis
 
 **VALIDITY**:
