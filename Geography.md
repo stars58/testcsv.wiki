@@ -75,7 +75,7 @@ possibility of double-counting in observation/ consolidated data [1 mark] though
 
 ### Graphs eg
 * [overall trend] Tourist arrivals has increased from 2007 to 2024 by 21.09 million people.
-• There was a significant increase from 2007 to 2019 by 25.46 million people.
-• The arrivals dropped drastically from 2019 to 2021 by 39.4 million people.
-• The arrivals rebounded / rose rapidly from 2021 to 2024 by 35.12 million people.
+* • There was a significant increase from 2007 to 2019 by 25.46 million people.
+* • The arrivals dropped drastically from 2019 to 2021 by 39.4 million people.
+* • The arrivals rebounded / rose rapidly from 2021 to 2024 by 35.12 million people.
  
