@@ -54,7 +54,7 @@ possibility of double-counting in observation/ consolidated data [1 mark] though
 
 -> for evaluating questions, please analyse the data carefully and think of any plausible answers! Don't stress out too much and like legit if we don't know the answers, at least write down something!!
 
-### Example
+### Validity eg
 * Unreliable - Number of days of data collection
 * > o [Explanation] One weekend in June is insufficient as there will be bias due to the effect of crowd difference during weekdays and weekends.
 * o Unreliable - Dates selected for data collection
@@ -72,3 +72,10 @@ possibility of double-counting in observation/ consolidated data [1 mark] though
 > * o [Explanation] sufficient time frame that includes peak and non peak periods where the amenity will be accessed by people.
 > * o [Explanation] Off peak periods between 0800-0900hrs and 1300- 1400hrs as seen in Fig. 1.4.
 > * o [Explanation] Accounts for the key period of time where the amenity will be used and avoids the large period of time that amenity is unused.
+
+### Graphs eg
+* [overall trend] Tourist arrivals has increased from 2007 to 2024 by 21.09 million people.
+• There was a significant increase from 2007 to 2019 by 25.46 million people.
+• The arrivals dropped drastically from 2019 to 2021 by 39.4 million people.
+• The arrivals rebounded / rose rapidly from 2021 to 2024 by 35.12 million people.
+ 
