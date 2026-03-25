@@ -78,4 +78,14 @@ possibility of double-counting in observation/ consolidated data [1 mark] though
 * There was a significant increase from 2007 to 2019 by 25.46 million people.
 * The arrivals dropped drastically from 2019 to 2021 by 39.4 million people.
 * The arrivals rebounded / rose rapidly from 2021 to 2024 by 35.12 million people.
+
+### Eg - Sense of palce
+The students accepted the hypothesis that “Punggol residents are satisfied with the amenities in Punggol”. Evaluate the validity of their conclusion.
+[6]
+• *  Based on Table 1.3, it is correct to accept the hypothesis as most of the residents chose ‘somewhat satisfied’ and ‘very satisfied’ options as shown by the mean calculations which is 36 and 29 accordingly.
+*  Moreover, the survey question asked are aligned to the purpose of the investigation
+* It might be valid as 100 people were interviewed which might be representative of the large population of residents in Punggol.
+*  However, the students collected data at only 1 location which is the entrance of Punggol Waterway Park. As most respondents could have been there to use the recreational space, their answers might be biased in saying they are very satisfied with the recreational spaces.
+* Interviewees may not have a clear understanding of the facilities such as “sustainable features’ which may result in inaccurate responses.
+*  It might not be valid if the students asked non-Punggol residents as there might be visiting residents from other neighbourhoods.
  
