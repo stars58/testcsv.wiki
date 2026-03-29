@@ -15,6 +15,7 @@
 * [Overview of Topic 1 Climate Cluster](https://www.youtube.com/watch?v=99_TRRPEvVg&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=46)
 * [Overview of Topic 2 Climate Cluster](https://www.youtube.com/watch?v=uM9WX_TvDb8&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=47)
 * [Overview of Topic 3 Climate Cluster](https://www.youtube.com/watch?v=obiqqiZeTSE&list=PLA_pcHk-l3EQn-VH2SaAG7ILOPTVpLgTR&index=48)
+* [Why do different places experience different weather and climate?](https://document.grail.moe/47349fe6b2a2466fa11775ba8e56cb06.pdf)
 
 ### Sample exams
 [St Nicholas 2025 exams with answer](https://document.grail.moe/e0043076d49d4de2a0e0652d68902d60.pdf)
