@@ -74,12 +74,20 @@ possibility of double-counting in observation/ consolidated data [1 mark] though
 > * o [Explanation] Accounts for the key period of time where the amenity will be used and avoids the large period of time that amenity is unused.
 
 ### Eg - Graphs
+Describing graphs
 * [overall trend] Tourist arrivals has increased from 2007 to 2024 by 21.09 million people.
 * There was a significant increase from 2007 to 2019 by 25.46 million people.
 * The arrivals dropped drastically from 2019 to 2021 by 39.4 million people.
 * The arrivals rebounded / rose rapidly from 2021 to 2024 by 35.12 million people.
 
-### Eg - Sense of palce
+Describing climographs
+* The distribution of rainfall for equatorial climate is all year ranging between 100m to 250mm. The distribution of cool temperature climate is abotu 40 - 50 mm
+* The total precipitation is much higher in equatorial climate at about 2630 mm compare to 600 mm
+* the annual temperature range of equatorial climate is about 2C
+* the mean annual temperature f equatorial climate about 27C, the mea temerature is about 11C
+
+
+### Eg - Sense of place
 The students accepted the hypothesis that “Punggol residents are satisfied with the amenities in Punggol”. Evaluate the validity of their conclusion.
 [6]
 • *  Based on Table 1.3, it is correct to accept the hypothesis as most of the residents chose ‘somewhat satisfied’ and ‘very satisfied’ options as shown by the mean calculations which is 36 and 29 accordingly.
