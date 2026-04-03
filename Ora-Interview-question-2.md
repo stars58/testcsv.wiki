@@ -280,8 +280,8 @@ Number of voting files must be odd i.e. 1, 3, 5, 7, 9, 11, 13, 15(max)
 
 ### How can you see Golden Gate errors?
 - Answer:
-ggsci> VIEW GGSEVT
-ggserr.log file
+``ggsci> VIEW GGSEVT``
+``ggserr.log file``
 
 ### Common Issues
 *  data inconsistencies 
@@ -301,7 +301,7 @@ parameter passthru indicates the source and target database tables structure are
 Difference between Classic and Microservices
 - Classic architecture in OGG involves deploying a single instance of the GoldenGate software on a server or a set of servers. This instance will handle all the data replication tasks, including capturing, transforming, and delivering data. In this architecture, GoldenGate is considered a monolithic application, where all the functionality is packaged together.
 
-On the other hand, Microservices Architecture (MA) in OGG involves breaking down the GoldenGate application into smaller, independent services, each responsible for a specific function or task. These services communicate with each other via APIs and can be deployed, scaled, and updated independently. This architecture is designed to provide greater flexibility, scalability, and maintainability to the application.
+- On the other hand, Microservices Architecture (MA) in OGG involves breaking down the GoldenGate application into smaller, independent services, each responsible for a specific function or task. These services communicate with each other via APIs and can be deployed, scaled, and updated independently. This architecture is designed to provide greater flexibility, scalability, and maintainability to the application.
 
 ## SQLServer
 * SQL Server Mirroring vs SQL Server AlwaysOn
