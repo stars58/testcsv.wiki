@@ -25,15 +25,13 @@
 
 **VALIDITY**:
 
-evaluate whether data is valid -> see if data supports hypothesis
-
-evaluate collection method -> see if the way they collected it supports their hypothesis (is it accurate?)
+* evaluate whether data is valid -> see if data supports hypothesis
+* evaluate collection method -> see if the way they collected it supports their hypothesis (is it accurate?)
 
 **RELIABILITY** 
 
-reliability -> how many times/frequency (if they repeated it diff timings diff days then it’s valid, if it’s only done irregularly/once then not valid)
-
-reliability is frequency -> just increase number of days conducting investigation
+* reliability -> how many times/frequency (if they repeated it diff timings diff days then it’s valid, if it’s only done irregularly/once then not valid)
+* reliability is frequency -> just increase number of days conducting investigation
 
 Write that the students have went out and collected results, not caring if the results are accurate or not, as long as it addresses the investigation question. Some usual answers are :
 
@@ -47,11 +45,11 @@ The students covered 2 locations that had a different range of public transport 
 
 common answers are like -> (quoted blocks are answers form some schs prelims papers!)
 
-sample size TOO small
+* sample size TOO small
 
 Time
 
-Double counting :
+* Double counting :
 
 possibility of double-counting in observation/ consolidated data [1 mark] though each pair simultaneously walked down a different stretch, they could be counting the same bicycle/ PMD travelling down the entire 1.7km length of Balestier Road
 
