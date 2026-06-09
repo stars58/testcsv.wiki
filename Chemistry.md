@@ -16,7 +16,7 @@
 * [Group 7 - The Halogens | Properties of Matter](https://www.youtube.com/watch?v=yW_C10cEzMk&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=48)
 
 ## Redox
-* [redox](ps://document.grail.moe/4e301bf700a1423991883e1350d43dca.pdf)
+* [redox](https://document.grail.moe/4e301bf700a1423991883e1350d43dca.pdf)
 * [redox ,cation/anion, gas](https://document.grail.moe/f6268545dc564f71ac153a7b5c5827c8.pdf)
 
  
