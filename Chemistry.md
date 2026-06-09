@@ -1,3 +1,6 @@
+## Summary notes
+* [Summary Notes](https://document.grail.moe/92c62998da0142ff99a5fa56db0c5907.pdf)
+
 ## Elements
 * [Parts Of An Atom](https://www.youtube.com/watch?v=cpBb2bgFO6I&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe)
 * [Ionic Bonding](https://www.youtube.com/watch?v=Qf07-8Jhhpc&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=2)
