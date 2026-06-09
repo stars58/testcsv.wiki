@@ -1,5 +1,6 @@
 ## Summary notes
 * [Summary Notes](https://document.grail.moe/92c62998da0142ff99a5fa56db0c5907.pdf)
+* [Chemistry notes](https://document.grail.moe/f33cba235a204a7c99e9df3facfe0bf4.pdf)
 
 ## Elements
 * [Parts Of An Atom](https://www.youtube.com/watch?v=cpBb2bgFO6I&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe)
