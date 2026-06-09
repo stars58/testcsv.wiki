@@ -14,12 +14,18 @@
 * [ The Reactivity Series - Metal Reactions | Displacement Reactions](https://www.youtube.com/watch?v=NBw5s7cuwMc&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=47)
 * [Group 1 Part 1](https://www.youtube.com/watch?v=Z9U0728-fPY&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=15)
 * [Group 7 - The Halogens | Properties of Matter](https://www.youtube.com/watch?v=yW_C10cEzMk&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=48)
+
+## Redox
+* [redox](ps://document.grail.moe/4e301bf700a1423991883e1350d43dca.pdf)
+* [redox ,cation/anion, gas](https://document.grail.moe/f6268545dc564f71ac153a7b5c5827c8.pdf)
+
  
 ## Moles
 * [Introduction to Moles](https://www.youtube.com/watch?v=wI56mHUDJgQ&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=41)
 * [How to Calculate Molar Mass Practice Problems](https://www.youtube.com/watch?v=Qflq48Foh2w&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=42)
 * [Gas Calculations - Volume & Moles | Mass, Moles & Mr](https://www.youtube.com/watch?v=Xx9xrkbDLog&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=43)
 * [Moles, Concentration & Volume Calculations](https://www.youtube.com/watch?v=MEQ1YGxfAQ4&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=44)
+* [Moles Concepts](https://document.grail.moe/05de28de6f6b4a3cba3048c186bdd6b0.pdf)
 
 ## Acids and Bases
 * [Acids & Bases - pH | Features | Neutralisation Reactions ](https://www.youtube.com/watch?v=Yrf3Z_TQu_k&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=26)
