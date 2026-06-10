@@ -139,7 +139,7 @@ Adrci
 Tfactl, ahf
 Alert.log
 
-migration
+### migration
 transaction : eg goldengate, logical standby, streams
 non transaction : duplcate db, physical standby trasportable db
 
@@ -305,8 +305,9 @@ Difference between Classic and Microservices
 
 ## SQLServer
 * SQL Server Mirroring vs SQL Server AlwaysOn
-* Database Mirroring sessions allows for only one database at a time
-* Mirroring is one-to-one meaning that you cannot have multi-site failovers
+ 1. Database Mirroring sessions allows for only one database at a time
+ 2. Mirroring is one-to-one meaning that you cannot have multi-site failovers
+3. [=Clustered vs. Non-Clustered Indexes: A clustered index physically reorders and stores data rows in the table based on the key (only one allowed per table). A non-clustered index creates a separate structure containing pointers back to the original data rows (multiple allowed per table
 * Recovery point objective (RPO) generally refers to calculating how much data loss a company can experience within a period .RPO deals with the maximum amount of data loss
 * Recovery time objective (RTO) often refers to the amount of time that an application, system and process can be down without causing significant damage to the business 
 
