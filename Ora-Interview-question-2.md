@@ -1,11 +1,11 @@
 ## Step-by-Step Applying PSU Patch in Oracle 12c For Single-Instance
 1. Check current version of Opatch Tool.
-1. Upgrade the Opatch utility.
-1. Take the backup of ORACLE_HOME.
-1. Shutdown the Database and Listener.
-1. Apply PSU patch on ORACLE_HOME.
-1. Execute Post installation Scripts (datapatch)
-1. Startup the Database and Listener.
+2. Upgrade the Opatch utility.
+3. Take the backup of ORACLE_HOME.
+4. Shutdown the Database and Listener.
+5. Apply PSU patch on ORACLE_HOME.
+6. Execute Post installation Scripts (datapatch)
+7. Startup the Database and Listener.
 
 
 1. TP - What did you learn in BIG Data?
@@ -52,15 +52,15 @@ Patch serverC and start the database
 ### Single Node1. 
 High Level steps for applying the Patch 
 1. Check current version of Opatch Tool
-1. Upgrade the Opatch utility
-1. Take the backup of ORACLE_HOME
-1. Shutdown the Database and Listener
-1. Apply PSU patch on ORACLE_HOME
-1. opatch apply
-1. Startup the Database and Listener
-1. SQL> startup;
-1. Execute Post installation Scripts (datapatch)
-1. ./datapatch -verbose
+2. Upgrade the Opatch utility
+3. Take the backup of ORACLE_HOME
+4. Shutdown the Database and Listener
+5. Apply PSU patch on ORACLE_HOME
+6. opatch apply
+7. Startup the Database and Listener
+8. SQL> startup;
+9. Execute Post installation Scripts (datapatch)
+10. ./datapatch -verbose
 
 
 Check the dba_registry_sqlpatch .
