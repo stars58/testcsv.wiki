@@ -1,0 +1,7 @@
+## Notes List
+* [Formula list](https://document.grail.moe/0b8f171979124a51ac5e2d2b274386a2.pdf)
+* [Notes and Overview](https://document.grail.moe/2a1a0c1f0c6d419fbc456fd31aece253.pdf)
+
+## Videos
+* [All Physics topics](https://www.youtube.com/watch?v=5gFQGWB74pk&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=36)
+* [Moments](https://www.youtube.com/watch?v=pqbPcLTz-tE&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=39)
