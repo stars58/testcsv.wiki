@@ -29,6 +29,7 @@ A: Automatic backups are taken every 4 hours; manual backups can be done using o
 Q: What happens if OCR is corrupted?
 A: Clusterware cannot start, and resources cannot be managed. Recovery is done using the latest logical or physical OCR backup.
 
+
 Q: What if both OCR and backups are lost?
 A: The cluster must be rebuilt, reconfiguring resources manually.
 
