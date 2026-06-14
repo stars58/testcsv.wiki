@@ -1,3 +1,4 @@
+## Part 1
 🔧 Oracle Database Patching
 Q: What is the difference between a Release Update (RU) and a Critical Patch Update (CPU)?
 A: RU includes both bug fixes and security patches, released quarterly. CPU is security-only and has been deprecated in favor of RU.
@@ -43,7 +44,7 @@ A: Flashback is faster since it uses flashback logs instead of restoring datafil
 Q: What background process manages flashback logs?
 A: RVWR (Recovery Writer).
 
-
+## Part 2
 Database Patching
 Role Relevance: The JD emphasizes patch management and system upgrades.
 
@@ -102,4 +103,38 @@ Differentiate normal vs guaranteed restore points.
 Show how flashback complements PITR.
 
 Sample Answer: “Guaranteed restore points ensure flashback logs are retained until dropped, allowing rollback even after major changes like patching. This is faster than PITR since it uses flashback logs instead of restoring datafiles.”
+
+## Part 3
+
+Role & Responsibilities
+“How does this role contribute to the bank’s overall IT strategy, especially in terms of high availability and disaster recovery?”
+
+“What are the biggest challenges the database team is currently facing, and how would you expect me to help address them?”
+
+🔧 Technology & Infrastructure
+“What versions of Oracle Database and RAC are currently in use, and what’s the roadmap for upgrades or patching?”
+
+“How does the team handle large‑scale patching across production RAC clusters while minimizing downtime?”
+
+“Are there any plans to adopt cloud‑based Oracle solutions or hybrid architectures?”
+
+📂 Clusterware & Recovery
+“What is the current strategy for OCR/OLR backup and recovery, and how often are corruption scenarios tested in DR drills?”
+
+“How frequently are flashback restore points used in practice, and do they form part of the standard rollback plan during patching?”
+
+📊 Performance & Monitoring
+“What monitoring tools or frameworks are used for RAC performance and cluster health?”
+
+“How does the team approach proactive performance tuning versus reactive troubleshooting?”
+
+🌍 Team & Culture
+“How is the database engineering team structured, and how does it collaborate with application teams and infrastructure teams?”
+
+“What opportunities exist for continuous learning and certification in Oracle technologies?”
+
+🎯 Strategic Outlook
+“What are the long‑term goals for database modernization at SMBC — for example, automation, DevOps integration, or cloud migration?”
+
+“How does the bank balance regulatory compliance with innovation in database management?”
 
