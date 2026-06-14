@@ -42,3 +42,64 @@ A: Flashback is faster since it uses flashback logs instead of restoring datafil
 
 Q: What background process manages flashback logs?
 A: RVWR (Recovery Writer).
+
+
+Database Patching
+Role Relevance: The JD emphasizes patch management and system upgrades.
+
+Interview Angle:
+
+Explain rolling patching in RAC to minimize downtime.
+
+Demonstrate knowledge of OPatch/datapatch workflows.
+
+Highlight experience with security compliance (RU vs CPU).
+
+Sample Answer: “In RAC, I apply patches in a rolling fashion using OPatch, ensuring one node remains online. After binaries are patched, I run datapatch to update the dictionary. This minimizes downtime and aligns with enterprise compliance requirements.”
+
+🖧 RAC Concepts
+Role Relevance: The JD stresses high availability and clustering.
+
+Interview Angle:
+
+Discuss cache fusion and how it ensures consistency.
+
+Explain split brain detection and how voting disks prevent it.
+
+Mention SCAN listeners and VIPs for client failover.
+
+Sample Answer: “Cache fusion allows RAC nodes to share blocks via the interconnect, ensuring consistency. Split brain is prevented by voting disks and quorum rules. SCAN listeners simplify client connections, while VIPs enable fast failover.”
+
+📂 OLR and OCR
+Role Relevance: The JD highlights clusterware administration.
+
+Interview Angle:
+
+Differentiate OLR (local registry) vs OCR (cluster registry).
+
+Show knowledge of backup/recovery procedures.
+
+Sample Answer: “OCR stores cluster-wide resource info, while OLR is node-local. I ensure OCR backups are scheduled and verified using ocrconfig. In case of corruption, I can restore from logical or physical backups.”
+
+⚠️ OCR Corruption Handling
+Role Relevance: The JD requires disaster recovery planning.
+
+Interview Angle:
+
+Explain impact of OCR corruption (clusterware won’t start).
+
+Detail recovery steps using backups.
+
+Sample Answer: “If OCR is corrupted, clusterware cannot manage resources. I would restore from the latest backup using ocrconfig -restore. If backups are unavailable, the cluster must be rebuilt, which is why I enforce strict backup policies.”
+
+⏪ Flashback Restore Points
+Role Relevance: The JD mentions backup, recovery, and DR strategies.
+
+Interview Angle:
+
+Differentiate normal vs guaranteed restore points.
+
+Show how flashback complements PITR.
+
+Sample Answer: “Guaranteed restore points ensure flashback logs are retained until dropped, allowing rollback even after major changes like patching. This is faster than PITR since it uses flashback logs instead of restoring datafiles.”
+
