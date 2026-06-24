@@ -2,6 +2,10 @@
 * [Summary Notes](https://document.grail.moe/92c62998da0142ff99a5fa56db0c5907.pdf)
 * [Chemistry notes](https://document.grail.moe/f33cba235a204a7c99e9df3facfe0bf4.pdf)
 
+## Deepseek gpt
+* [T04 Moles](https://online.fliphtml5.com/gdqgn/ilovepdf_merged/)
+* [T07 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Based-all/)
+
 ## Elements (video)
 * [Parts Of An Atom](https://www.youtube.com/watch?v=cpBb2bgFO6I&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe)
 * [Ionic Bonding](https://www.youtube.com/watch?v=Qf07-8Jhhpc&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=2)
