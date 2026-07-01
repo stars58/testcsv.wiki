@@ -3,8 +3,8 @@
 * [Chemistry notes](https://document.grail.moe/f33cba235a204a7c99e9df3facfe0bf4.pdf)
 
 ## Deepseek gpt
-* [T04 Moles](https://online.fliphtml5.com/gdqgn/ilovepdf_merged/)
-* [T07 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Based-all/)
+* [T04 Moles](https://online.fliphtml5.com/gdqgn/T07-Moles-All_merged/)
+* [T07 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Base_merged/)
 
 ## Elements (video)
 * [Parts Of An Atom](https://www.youtube.com/watch?v=cpBb2bgFO6I&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe)
