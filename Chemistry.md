@@ -6,6 +6,7 @@
 * [T04 Moles](https://online.fliphtml5.com/gdqgn/T07-Moles-All_merged/)
 * [T07 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Base_merged/)
 * [T10 Redox - MCQ](https://online.fliphtml5.com/gdqgn/T10-Redox-01_merged/)
+* [T12 Reactivity](https://online.fliphtml5.com/gdqgn/T12-Reactivity_merged/)
 
 ## Elements (video)
 * [Parts Of An Atom](https://www.youtube.com/watch?v=cpBb2bgFO6I&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe)
