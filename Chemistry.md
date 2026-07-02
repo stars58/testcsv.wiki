@@ -3,8 +3,8 @@
 * [Chemistry notes](https://document.grail.moe/f33cba235a204a7c99e9df3facfe0bf4.pdf)
 
 ## Deepseek gpt
-* [T04 Moles](https://online.fliphtml5.com/gdqgn/T07-Moles-All_merged/)
-* [T07 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Base_merged/)
+* [T07 Moles](https://online.fliphtml5.com/gdqgn/T07-Moles-All_merged/)
+* [T08 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Base_merged/)
 * [T10 Redox - MCQ](https://online.fliphtml5.com/gdqgn/T10-Redox-01_merged/)
 * [T12 Reactivity](https://online.fliphtml5.com/gdqgn/T12-Reactivity_merged/)
 
