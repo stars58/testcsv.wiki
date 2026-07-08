@@ -7,6 +7,7 @@
 * [T03 Dynamics - MCQ](https://online.fliphtml5.com/gdqgn/Physics-T03-Dynamics-MCQ/)
 * [T03 Dynamics - SQ](https://online.fliphtml5.com/gdqgn/Physics-T03-Dynamics_merged/)
 * [T09 Light - MCQ](https://online.fliphtml5.com/gdqgn/Physic-t09-Light_merged/)
+* [T22 Electric Specturm](https://online.fliphtml5.com/gdqgn/T22-Elecrric-Specturm_merged/)
 
 ## Videos
 * [All Physics topics](https://www.youtube.com/watch?v=5gFQGWB74pk&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=36)
