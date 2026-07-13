@@ -5,7 +5,7 @@
 ## Deepseek gpt
 * [T02 Kinemetrics](https://online.fliphtml5.com/gdqgn/Physics-T02-Kinimetrics/)
 * [T03 Dynamics - MCQ](https://online.fliphtml5.com/gdqgn/Physics-T03-Dynamics-MCQ/)
-* [T03 Dynamics - SQ](https://online.fliphtml5.com/gdqgn/Physics-T03-Dynamics_merged/)
+* [T03 Dynamics - SQ](https://online.fliphtml5.com/gdqgn/T04-Dyanamic_SQ_merged/)
 * [T04 Mass - MCQ](https://online.fliphtml5.com/gdqgn/T04-Mass_MCQ_merged/)
 * [T09 Light - MCQ](https://online.fliphtml5.com/gdqgn/Physic-t09-Light_merged/)
 * [T10 Waves](https://online.fliphtml5.com/gdqgn/Physics-T10-Waves_merged/)
