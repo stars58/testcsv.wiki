@@ -10,7 +10,7 @@
 * [T10 Redox - MCQ](https://online.fliphtml5.com/gdqgn/T10-Redox-01_merged/)
 * [T12 Reactivity](https://online.fliphtml5.com/gdqgn/T12-Reactivity_merged/)
 * [T16 Hydrocarbon - MCQ](https://online.fliphtml5.com/gdqgn/T16-Hydrocarbon-MCQ_merged/)
-* [T16 Hydrocarbon - SQ](url)
+* [T16 Hydrocarbon - SQ](https://online.fliphtml5.com/gdqgn/T16-Hydrocarbon_SQ_merged/)
 
 ## Elements (video)
 * [Parts Of An Atom](https://www.youtube.com/watch?v=cpBb2bgFO6I&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe)
