@@ -9,6 +9,8 @@
 * [T08 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Base_merged/)
 * [T10 Redox - MCQ](https://online.fliphtml5.com/gdqgn/T10-Redox-01_merged/)
 * [T12 Reactivity](https://online.fliphtml5.com/gdqgn/T12-Reactivity_merged/)
+* [T13 Chemical Energies](https://online.fliphtml5.com/gdqgn/T13-Chemical-Energies_merged/)
+* [T14 Rate-of-Reactions - MCQ](https://online.fliphtml5.com/gdqgn/T14-Rate-of-Reactions-MCQ_merged/)
 * [T16 Hydrocarbon - MCQ](https://online.fliphtml5.com/gdqgn/T16-Hydrocarbon-MCQ_merged/)
 * [T16 Hydrocarbon - SQ](https://online.fliphtml5.com/gdqgn/T16-Hydrocarbon_SQ_merged/)
 
