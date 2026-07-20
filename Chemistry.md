@@ -5,8 +5,10 @@
 ## Deepseek gpt
 * [T03 Atomic structure](https://online.fliphtml5.com/gdqgn/T03-Atomic-structure_merged/)
 * [T04 Chemical bonding](https://online.fliphtml5.com/gdqgn/T04-Chemical-bonding/)
+* [T05-06 Structure of Materials](T09-Quantitative-Analysis)
 * [T07 Moles](https://online.fliphtml5.com/gdqgn/T07-Moles-All_merged/)
 * [T08 Acid and Bases](https://online.fliphtml5.com/gdqgn/T08-Acid-and-Base_merged/)
+* [T08 Quantiative Analyusis](https://online.fliphtml5.com/gdqgn/T09-Quantitative-Analysis_merged/)
 * [T10 Redox - MCQ](https://online.fliphtml5.com/gdqgn/T10-Redox-01_merged/)
 * [T12 Reactivity](https://online.fliphtml5.com/gdqgn/T12-Reactivity_merged/)
 * [T13 Chemical Energies](https://online.fliphtml5.com/gdqgn/T13-Chemical-Energies_merged/)
