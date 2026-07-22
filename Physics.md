@@ -6,6 +6,7 @@
 * [T02 Kinemetrics](https://online.fliphtml5.com/gdqgn/Physics-T02-Kinimetrics/)
 * [T03 Dynamics - MCQ](https://online.fliphtml5.com/gdqgn/Physics-T03-Dynamics-MCQ/)
 * [T03 Dynamics - SQ](https://online.fliphtml5.com/gdqgn/T04-Dyanamic_SQ_merged/)
+* [T04 Moments - SQ](https://online.fliphtml5.com/gdqgn/T04-Moments--SQ_merged/)
 * [T05 Mass - MCQ](https://online.fliphtml5.com/gdqgn/T04-Mass_MCQ_merged/)
 * [T08A Kinetic Particles](https://online.fliphtml5.com/gdqgn/Physics-T08A-Kinetic-Particle_merged/)
 * [T08B Kinetic Particles](https://online.fliphtml5.com/gdqgn/Physics-T08A-Kinetic-Particle_merged/)
