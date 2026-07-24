@@ -8,6 +8,7 @@
 * [T03 Dynamics - SQ](https://online.fliphtml5.com/gdqgn/T04-Dyanamic_SQ_merged/)
 * [T04 Moments - SQ](https://online.fliphtml5.com/gdqgn/T04-Moments--SQ_merged/)
 * [T05 Mass - MCQ](https://online.fliphtml5.com/gdqgn/T04-Mass_MCQ_merged/)
+* [T05 Mass - SQ](https://online.fliphtml5.com/gdqgn/T05-Mass-SQ_-merged/)
 * [T08A Kinetic Particles](https://online.fliphtml5.com/gdqgn/Physics-T08A-Kinetic-Particle_merged/)
 * [T08B Kinetic Particles](https://online.fliphtml5.com/gdqgn/Physics-T08A-Kinetic-Particle_merged/)
 * [T10 Waves](https://online.fliphtml5.com/gdqgn/Physics-T10-Waves_merged/)
