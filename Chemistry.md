@@ -15,7 +15,7 @@
 * [T14 Rate-of-Reactions - MCQ](https://online.fliphtml5.com/gdqgn/T14-Rate-of-Reactions-MCQ_merged/)
 * [T16 Hydrocarbon - MCQ](https://online.fliphtml5.com/gdqgn/T16-Hydrocarbon-MCQ_merged/)
 * [T16 Hydrocarbon - SQ](https://online.fliphtml5.com/gdqgn/T16-Hydrocarbon_SQ_merged/)
-
+* [T17 Alcohol](https://online.fliphtml5.com/gdqgn/T17-Alcohol_merged/
 ## Elements (video)
 * [Parts Of An Atom](https://www.youtube.com/watch?v=cpBb2bgFO6I&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe)
 * [Ionic Bonding](https://www.youtube.com/watch?v=Qf07-8Jhhpc&list=PLVHZ2wy-tOdnYrTvR_X41rQeeW3R3Xvxe&index=2)
