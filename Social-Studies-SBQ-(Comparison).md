@@ -76,15 +76,11 @@ Comparing the actual messages, inferences, and evidence regarding a shared Basis
 Paragraph Structure for Content Comparison (PEEL)
 For both similarity and difference paragraphs, follow this structure [[04:03](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=243)]:
 
-P (Point / BOC): Must include key question words (e.g., "Sources A and B are similar in...") along with a specific criteria [[04:51](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=291)].
-
-E (Evidence Source A): Direct quote or specific stat from Source A [[05:27](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=327)].
-
-E (Explanation Source A): Explain the meaning of Source A without repeating the same words verbatim [[05:38](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=338)].
-
-E (Evidence Source B): Direct quote or specific detail from Source B [[05:48](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=348)].
-
-E (Explanation Source B): Explain Source B to show how it supports or contrasts Source A [[05:51](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=351)].
+* P (Point / BOC): Must include key question words (e.g., "Sources A and B are similar in...") along with a specific criteria [[04:51](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=291)].
+* E (Evidence Source A): Direct quote or specific stat from Source A [[05:27](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=327)].
+* E (Explanation Source A): Explain the meaning of Source A without repeating the same words verbatim [[05:38](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=338)].
+* E (Evidence Source B): Direct quote or specific detail from Source B [[05:48](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=348)].
+* E (Explanation Source B): Explain Source B to show how it supports or contrasts Source A [[05:51](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=351)].
 
 Writing the Basis of Comparison (BOC) for Differences
 Mr Goh outlines two ways to state the point for a difference paragraph [[07:38](http://www.youtube.com/watch?v=Tsr2jdNWLlU&t=458)]:
