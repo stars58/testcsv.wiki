@@ -1,3 +1,6 @@
+# Answering Questions
+* [How to answer structured question](https://github.com/stars58/testcsv/blob/main/Geography%20Exam%20Structured%20Questions%20Notes.pdf)
+
 # Geography Upper sec
 
 * [Weather and Climate](https://sites.google.com/a/moe.edu.sg/physical-geography-2023/weather-and-climate?authusGer=0)
@@ -81,7 +84,7 @@ Describing graphs
 * The arrivals dropped drastically from 2019 to 2021 by 39.4 million people.
 * The arrivals rebounded / rose rapidly from 2021 to 2024 by 35.12 million people.
 
-Describing climographs
+### Describing climographs
 * The distribution of rainfall for equatorial climate is all year ranging between 100m to 250mm. The distribution of cool temperature climate is abotu 40 - 50 mm
 * The total precipitation is much higher in equatorial climate at about 2630 mm compare to 600 mm
 * the annual temperature range of equatorial climate is about 2C
